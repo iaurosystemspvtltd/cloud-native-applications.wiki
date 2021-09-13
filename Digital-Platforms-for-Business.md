@@ -1,0 +1,4 @@
+# **Digital platforms for business: How platforms can improve business**
+
+Digital platforms have become an absolute must for any business and are no longer a digital natives strategy. According to a popular survey, “platforms are quickly becoming a must for competition and a foundation for creating new value — and companies that fail to embrace them may be left on the sidelines by watching them.” Many digital platforms have become an integral part of the business landscape and are no longer exclusively digital natives’ domains. 
+To know more: https://www.iauro.com/digital-platforms-for-business-how-platforms-can-improve-business
